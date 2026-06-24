@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maintenance - EASTC Students Organization Web Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html" aria-label="EASTCSO home">
+        <img src="assets/EASTC_logo.png" alt="EASTCSO logo">
+        <span>EASTCSO Portal</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <div class="nav-links" id="nav-links">
+        <a href="about.html">About</a>
+        <a href="leaders.html">Leaders</a>
+        <a href="events.html">Events</a>
+        <a href="services.html">Services</a>
+        <a href="maintenance.html">Maintenance</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="content-grid" aria-label="Portal content">
+      <div class="main-column">
+        <section class="section" id="crud">
+          <p class="section-kicker">Maintenance</p>
+          <h2>Manage announcements and activities</h2>
+          <form class="record-form" id="record-form">
+            <input type="hidden" id="record-id">
+            <label>
+              Title
+              <input type="text" id="title" placeholder="e.g. Election briefing" required>
+            </label>
+            <label>
+              Category
+              <select id="category" required>
+                <option value="">Choose category</option>
+                <option>Announcement</option>
+                <option>Event</option>
+                <option>Service</option>
+                <option>Activity</option>
+              </select>
+            </label>
+            <label>
+              Date
+              <input type="date" id="date" required>
+            </label>
+            <label class="full">
+              Description
+              <textarea id="description" rows="4" placeholder="Write a short description..." required></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="button primary" type="submit" id="submit-button">Create Record</button>
+              <button class="button ghost" type="button" id="reset-button">Clear</button>
+            </div>
+          </form>
+
+          <div class="record-toolbar">
+            <label>
+              Search records
+              <input type="search" id="search" placeholder="Search title, category, or date">
+            </label>
+            <button class="button danger" type="button" id="clear-storage">Delete All</button>
+          </div>
+
+          <div class="records" id="records" aria-live="polite"></div>
+        </section>
+      </div>
+
+      <aside class="sidebar" aria-label="Student services and announcements">
+        <section class="panel">
+          <h2>Latest Announcements</h2>
+          <ul class="stack-list">
+            <li>Group presentations begin during the first week of July 2026.</li>
+            <li>Submit project links through Moodle before 30 June 2026.</li>
+            <li>Class representatives should update committee lists weekly.</li>
+          </ul>
+        </section>
+        <section class="panel">
+          <h2>Useful Links</h2>
+          <div class="link-list">
+            <a href="https://www.eastc.ac.tz/" target="_blank" rel="noreferrer">EASTC Website</a>
+            <a href="contact.html">Contact EASTCSO</a>
+            <a href="maintenance.html">Manage Records</a>
+          </div>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 EASTC Students Organization. Web Design and Development Project.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
